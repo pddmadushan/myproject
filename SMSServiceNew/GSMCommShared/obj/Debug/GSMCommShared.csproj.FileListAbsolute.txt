@@ -1,0 +1,39 @@
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommShared\bin\Debug\GSMCommShared.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommShared\bin\Debug\GSMCommShared.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommShared\obj\Debug\GSMCommShared.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csprojAssemblyReference.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csproj.CoreCompileInputs.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\bin\Debug\GSMCommShared.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csproj.AssemblyReference.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.csproj.CoreCompileInputs.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommShared\obj\Debug\GSMCommShared.pdb

@@ -1,0 +1,4 @@
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\bin\Release\GSMCommShared.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\bin\Release\GSMCommShared.pdb
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\obj\Release\GSMCommShared.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommShared\obj\Release\GSMCommShared.pdb

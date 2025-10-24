@@ -1,0 +1,76 @@
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\bin\Debug\GSMCommunication.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\bin\Debug\GSMCommunication.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\bin\Debug\GSMCommShared.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\bin\Debug\PDUConverter.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\bin\Debug\GSMCommShared.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\bin\Debug\PDUConverter.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\obj\Debug\GSMCommunication.csprojResolveAssemblyReference.cache
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\obj\Debug\GSMCommunication.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\obj\Debug\GSMCommunication.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\obj\Debug\GSMCommunication.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csprojAssemblyReference.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csproj.CoreCompileInputs.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csproj.CopyComplete
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommunication.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\GSMCommShared.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\bin\Debug\PDUConverter.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csproj.AssemblyReference.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.csproj.CoreCompileInputs.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommu.15B08871.Up2Date
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\GSMCommunication\obj\Debug\GSMCommunication.pdb

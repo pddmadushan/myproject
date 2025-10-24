@@ -1,0 +1,36 @@
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\obj\Debug\XtreamDataAccess.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\SMSService\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\LINDSIS Xtream\SMSService\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\SMSService\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\LINDSIS Xtream\SMSService\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csprojAssemblyReference.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csproj.CoreCompileInputs.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csproj.AssemblyReference.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.csproj.CoreCompileInputs.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb

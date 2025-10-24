@@ -1,0 +1,492 @@
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileM.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1773
+Date :10/14/2025 12:11:48 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileM.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1773
+Date :10/14/2025 12:11:50 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:11:55 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:11:56 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:12:36 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:12:37 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:13:24 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:13:28 AM
+
+-----------------------------------------------------------------------------
+
+Message :Could not find a part of the path 'D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\bin\Debug\ProfilePictures\DefaultProfileF.jpg'.<br/>
+StackTrace :   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.File.Open(String path, FileMode mode, FileAccess access, FileShare share)
+   at MS.Internal.AppModel.ContentFilePart.CriticalOpenFile(String filename)
+   at MS.Internal.AppModel.ContentFilePart.GetStreamCore(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackagePart.GetStream(FileMode mode, FileAccess access)
+   at System.IO.Packaging.PackWebResponse.CachedResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.GetResponseStream()
+   at System.IO.Packaging.PackWebResponse.get_ContentType()
+   at System.Windows.Media.Imaging.BitmapDecoder.SetupDecoderFromUriOrStream(Uri uri, Stream stream, BitmapCacheOption cacheOption, Guid& clsId, Boolean& isOriginalWritable, Stream& uriStream, UnmanagedMemoryStream& unmanagedMemoryStream, SafeFileHandle& safeFilehandle)
+   at System.Windows.Media.Imaging.BitmapDecoder.CreateFromUriOrStream(Uri baseUri, Uri uri, Stream stream, BitmapCreateOptions createOptions, BitmapCacheOption cacheOption, RequestCachePolicy uriCachePolicy, Boolean insertInDecoderCache)
+   at System.Windows.Media.Imaging.BitmapImage.FinalizeCreation()
+   at System.Windows.Media.Imaging.BitmapImage.EndInit()
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource, RequestCachePolicy uriCachePolicy)
+   at System.Windows.Media.Imaging.BitmapImage..ctor(Uri uriSource)
+   at CMSXtream.Pages.DataEntry.Student.BindUserProfilePicture() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1777
+Date :10/14/2025 12:14:32 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 658
+Date :10/21/2025 9:10:04 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 658
+Date :10/21/2025 10:24:24 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 10:33:11 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 10:43:56 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 10:48:32 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 10:55:20 PM
+
+-----------------------------------------------------------------------------
+
+Message :Procedure or function 'UPDATE_FP_DELETE_FLG' expects parameter '@CARD_NUMBER', which was not supplied.<br/>
+StackTrace :   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(SqlConnection connection, CommandType commandType, String commandText, SqlParameter[] commandParameters) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 219
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(String connectionString, CommandType commandType, String commandText, SqlParameter[] commandParameters) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 153
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(String connectionString, String spName, Object[] parameterValues) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 187
+   at XtreamDataAccess.SMSDA.InsertFringerPrintDelFlg(String BADGENUMBER, String CARD_NUMBER, String PASS_WORD) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SMSDA.cs:line 274
+   at StandaloneSDKDemo.SDKHelper.sta_DelUserTmp(String sUserID) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Handlers\SDKHelper.cs:line 952
+   at CMSXtream.Pages.DataEntry.Student.ActiveUnchecked() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1407
+Date :10/21/2025 11:01:31 PM
+
+-----------------------------------------------------------------------------
+
+Message :Procedure or function 'UPDATE_FP_DELETE_FLG' expects parameter '@CARD_NUMBER', which was not supplied.<br/>
+StackTrace :   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(SqlConnection connection, CommandType commandType, String commandText, SqlParameter[] commandParameters) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 219
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(String connectionString, CommandType commandType, String commandText, SqlParameter[] commandParameters) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 153
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(String connectionString, String spName, Object[] parameterValues) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 187
+   at XtreamDataAccess.SMSDA.InsertFringerPrintDelFlg(String BADGENUMBER, String CARD_NUMBER, String PASS_WORD) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SMSDA.cs:line 274
+   at StandaloneSDKDemo.SDKHelper.sta_DelUserTmp(String sUserID) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Handlers\SDKHelper.cs:line 952
+   at CMSXtream.Pages.DataEntry.Student.ActiveUnchecked() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1407
+Date :10/21/2025 11:01:42 PM
+
+-----------------------------------------------------------------------------
+
+Message :Procedure or function 'UPDATE_FP_DELETE_FLG' expects parameter '@CARD_NUMBER', which was not supplied.<br/>
+StackTrace :   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(SqlConnection connection, CommandType commandType, String commandText, SqlParameter[] commandParameters) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 219
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(String connectionString, CommandType commandType, String commandText, SqlParameter[] commandParameters) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 153
+   at XtreamDataAccess.SqlHelper.ExecuteNonQuery(String connectionString, String spName, Object[] parameterValues) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SQLHelper\SQLHelper.cs:line 187
+   at XtreamDataAccess.SMSDA.InsertFringerPrintDelFlg(String BADGENUMBER, String CARD_NUMBER, String PASS_WORD) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\XtreamDataAccess\SMSDA.cs:line 274
+   at StandaloneSDKDemo.SDKHelper.sta_DelUserTmp(String sUserID) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Handlers\SDKHelper.cs:line 952
+   at CMSXtream.Pages.DataEntry.Student.ActiveUnchecked() in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Pages\DataEntry\Student.xaml.cs:line 1407
+Date :10/21/2025 11:01:59 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 11:03:23 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 11:08:11 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 11:44:52 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/21/2025 11:45:41 PM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 12:05:22 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 12:22:20 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 12:24:23 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 12:27:22 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 12:40:44 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 12:49:20 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:00:20 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:00:48 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:09:16 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:11:22 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:14:55 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:17:10 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:20:53 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:21:23 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 1:27:11 AM
+
+-----------------------------------------------------------------------------
+
+Message :The calling thread cannot access this object because a different thread owns it.<br/>
+StackTrace :   at System.Windows.Threading.Dispatcher.VerifyAccess()
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Controls.ContentControl.set_Content(Object value)
+   at WpfApplication2.MainWindow.setLableMessage(String messageLable) in D:\A_SYSTEM\GYMSY\GYMSY\GYMSY_ATT_TOGETHER\GYMMGT\CMSXtream\Login.xaml.cs:line 666
+Date :10/22/2025 9:43:20 PM
+
+-----------------------------------------------------------------------------
+

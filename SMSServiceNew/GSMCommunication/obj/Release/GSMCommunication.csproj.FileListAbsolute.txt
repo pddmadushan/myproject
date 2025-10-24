@@ -1,0 +1,1 @@
+D:\ZKT\GYMSY\SMSServiceNew\GSMCommunication\obj\Release\GSMCommunication.csprojResolveAssemblyReference.cache

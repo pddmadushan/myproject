@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|d:\\a_system\\gymsy\\gymsy\\gymsy_att_together\\gymmgt\\cmsxtream\\pages\\view\\fingerprintsummary.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\view\\fingerprintsummary.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\pages\\view\\fingerprintsummary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\view\\fingerprintsummary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\pages\\view\\classattendance.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\view\\classattendance.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\pages\\dataentry\\divicemaintance.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\dataentry\\divicemaintance.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\pages\\view\\classattendance.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\view\\classattendance.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\pages\\dataentry\\student.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\dataentry\\student.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\cmsxtream\\pages\\dataentry\\student.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{034794D6-1B9D-4E19-A1C9-4EA7E41446D5}|CMSXtream\\CMSXtream.csproj|solutionrelative:cmsxtream\\pages\\dataentry\\student.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DiviceMaintance.xaml.cs",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\DataEntry\\DiviceMaintance.xaml.cs",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\DataEntry\\DiviceMaintance.xaml.cs",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\DataEntry\\DiviceMaintance.xaml.cs",
+              "RelativeToolTip": "CMSXtream\\Pages\\DataEntry\\DiviceMaintance.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:18:21.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClassAttendance.xaml",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\ClassAttendance.xaml",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\View\\ClassAttendance.xaml",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\ClassAttendance.xaml",
+              "RelativeToolTip": "CMSXtream\\Pages\\View\\ClassAttendance.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T19:18:06.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.xaml.cs",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\DataEntry\\Student.xaml.cs",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\DataEntry\\Student.xaml.cs",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\DataEntry\\Student.xaml.cs",
+              "RelativeToolTip": "CMSXtream\\Pages\\DataEntry\\Student.xaml.cs",
+              "ViewState": "AgIAADIFAAAAAAAAAIAwwFcFAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:52:11.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.xaml",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\DataEntry\\Student.xaml",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\DataEntry\\Student.xaml",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\DataEntry\\Student.xaml",
+              "RelativeToolTip": "CMSXtream\\Pages\\DataEntry\\Student.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T18:20:39.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FingerPrintSummary.xaml",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\FingerPrintSummary.xaml",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\View\\FingerPrintSummary.xaml",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\FingerPrintSummary.xaml",
+              "RelativeToolTip": "CMSXtream\\Pages\\View\\FingerPrintSummary.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T17:47:12.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FingerPrintSummary.xaml.cs",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\FingerPrintSummary.xaml.cs",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\View\\FingerPrintSummary.xaml.cs",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\FingerPrintSummary.xaml.cs",
+              "RelativeToolTip": "CMSXtream\\Pages\\View\\FingerPrintSummary.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:47:54.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.config",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\app.config",
+              "RelativeDocumentMoniker": "CMSXtream\\app.config",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\app.config",
+              "RelativeToolTip": "CMSXtream\\app.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-21T15:37:04.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassAttendance.xaml.cs",
+              "DocumentMoniker": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\ClassAttendance.xaml.cs",
+              "RelativeDocumentMoniker": "CMSXtream\\Pages\\View\\ClassAttendance.xaml.cs",
+              "ToolTip": "D:\\A_SYSTEM\\GYMSY\\GYMSY\\GYMSY_ATT_TOGETHER\\GYMMGT\\CMSXtream\\Pages\\View\\ClassAttendance.xaml.cs",
+              "RelativeToolTip": "CMSXtream\\Pages\\View\\ClassAttendance.xaml.cs",
+              "ViewState": "AgIAAIkBAAAAAAAAAAAnwJUBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T02:48:29.652Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

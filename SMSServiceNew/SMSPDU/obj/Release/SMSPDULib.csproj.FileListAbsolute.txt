@@ -1,0 +1,5 @@
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\bin\Release\SMSPDULib.dll
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\bin\Release\SMSPDULib.pdb
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\obj\Release\SMSPDULib.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\obj\Release\SMSPDULib.dll
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\obj\Release\SMSPDULib.pdb

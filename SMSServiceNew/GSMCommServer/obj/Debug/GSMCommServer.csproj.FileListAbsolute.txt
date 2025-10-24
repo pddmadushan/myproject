@@ -1,0 +1,23 @@
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\GSMCommServer.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\GSMCommServer.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\GSMCommShared.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\GSMCommunication.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\PDUConverter.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\GSMCommShared.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\GSMCommunication.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\bin\Debug\PDUConverter.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\obj\Debug\GSMCommServer.csprojResolveAssemblyReference.cache
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\obj\Debug\GSMCommServer.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\GSMCommServer\obj\Debug\GSMCommServer.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\GSMCommServer.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\GSMCommServer.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\GSMCommShared.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\GSMCommunication.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\GSMCommShared.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\GSMCommunication.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\obj\Debug\GSMCommServer.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\obj\Debug\GSMCommServer.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\GSMCommServer\obj\Debug\GSMCommServer.pdb
+D:\LINDSIS Xtream\SMSServiceNew\GSMCommServer\obj\Debug\GSMCommServer.csprojResolveAssemblyReference.cache

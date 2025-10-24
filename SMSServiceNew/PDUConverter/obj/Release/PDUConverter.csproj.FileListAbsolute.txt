@@ -1,0 +1,5 @@
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\bin\Release\PDUConverter.dll
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\bin\Release\PDUConverter.pdb
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\obj\Release\PDUConverter.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\obj\Release\PDUConverter.dll
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\obj\Release\PDUConverter.pdb

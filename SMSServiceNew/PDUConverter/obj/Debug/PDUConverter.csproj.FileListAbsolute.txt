@@ -1,0 +1,41 @@
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\PDUConverter\bin\Debug\PDUConverter.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\PDUConverter\bin\Debug\PDUConverter.pdb
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\PDUConverter\obj\Debug\PDUConverter.csprojResolveAssemblyReference.cache
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\PDUConverter\obj\Debug\PDUConverter.dll
+C:\Users\dinesha\Downloads\New folder (4)\GSMComm-master\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\PDUConverter\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\Test\GSMComm-master\PDUConverter\obj\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\Test\GSMComm-master\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\PDUConverter\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\PDUConverter\obj\Debug\PDUConverter.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\PDUConverter\obj\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\SAMPLES\SMS PDU + GSMCOMM\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.dll
+D:\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.dll
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.dll
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\ZKT\GYMSY\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csprojAssemblyReference.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csproj.CoreCompileInputs.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\bin\Debug\PDUConverter.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csproj.AssemblyReference.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.csproj.CoreCompileInputs.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\PDUConverter\obj\Debug\PDUConverter.pdb

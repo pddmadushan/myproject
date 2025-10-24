@@ -1,0 +1,36 @@
+C:\Users\dinesha\Downloads\New folder\sms-pdu1\trunk\Src\SMSPDU\obj\Debug\SMSPDULib.dll
+C:\Users\dinesha\Downloads\New folder\sms-pdu1\trunk\Src\SMSPDU\obj\Debug\SMSPDULib.pdb
+C:\Users\dinesha\Downloads\New folder\sms-pdu1\trunk\Src\SMSPDU\bin\Debug\SMSPDULib.dll
+C:\Users\dinesha\Downloads\New folder\sms-pdu1\trunk\Src\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\LINDSIS Xtream\SMSService\SMSPDU\bin\Debug\SMSPDULib.dll
+D:\LINDSIS Xtream\SMSService\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\LINDSIS Xtream\SMSService\SMSPDU\obj\Debug\SMSPDULib.csprojResolveAssemblyReference.cache
+D:\LINDSIS Xtream\SMSService\SMSPDU\obj\Debug\SMSPDULib.dll
+D:\LINDSIS Xtream\SMSService\SMSPDU\obj\Debug\SMSPDULib.pdb
+D:\LINDSIS Xtream\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.dll
+D:\LINDSIS Xtream\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.dll
+D:\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.pdb
+D:\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.dll
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.dll
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.pdb
+D:\ZKT\GYMSY\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csprojResolveAssemblyReference.cache
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.dll
+D:\MY\A_SYSTEM\GYMSY\GYMSY\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csprojAssemblyReference.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csproj.CoreCompileInputs.cache
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.dll
+D:\MY\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\bin\Debug\SMSPDULib.pdb
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csproj.AssemblyReference.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.csproj.CoreCompileInputs.cache
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.dll
+D:\A_SYSTEM\LINDSIS Xtream\SMSServiceNew\SMSPDU\obj\Debug\SMSPDULib.pdb

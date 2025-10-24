@@ -1,0 +1,9 @@
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\bin\Release\XtreamDataAccess.dll
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\bin\Release\XtreamDataAccess.pdb
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\obj\Release\XtreamDataAccess.dll
+D:\LINDSIS Xtream\CMSXtream\XtreamDataAccess\obj\Release\XtreamDataAccess.pdb
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\bin\Release\XtreamDataAccess.dll
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\bin\Release\XtreamDataAccess.pdb
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Release\XtreamDataAccess.csprojResolveAssemblyReference.cache
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Release\XtreamDataAccess.dll
+D:\ZKT\GYMSY\SMSServiceNew\XtreamDataAccess\obj\Release\XtreamDataAccess.pdb
