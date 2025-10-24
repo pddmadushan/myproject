@@ -1,0 +1,13 @@
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\XtreamDataAccess.dll
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\XtreamDataAccess.pdb
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\EPPlus.dll
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\EPPlus.xml
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\obj\Debug\XtreamDataAccess.csproj.AssemblyReference.cache
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\obj\Debug\XtreamDataAccess.csproj.CoreCompileInputs.cache
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\obj\Debug\XtreamDa.5D8D6DA1.Up2Date
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\obj\Debug\XtreamDataAccess.dll
+C:\Users\MYPC\Source\Repos\LINDSIS\XtreamDataAccess\obj\Debug\XtreamDataAccess.pdb
